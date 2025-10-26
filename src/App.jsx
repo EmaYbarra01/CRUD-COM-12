@@ -1,38 +1,23 @@
-import Header from "./components/Header";
-import Footer from "./components/Footer";
-import { Routes, Route } from "react-router-dom";
-import HomePage from "./pages/HomePage";
-import AdminPage from "./pages/AdminPage";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Login from "./pages/Login";
-import "./App.css";
-import Products from "./pages/Products";
-import Users from "./pages/Users";
-import ProtectedRoute from "./components/ProtectedRoute";
+import DashboardLayout from "./layouts/DashboardLayout";
+import Mesas from "./pages/Mesas";
+import POSLayout from "./features/pos/POSLayout";
 
 function App() {
-
-
   return (
-    <>
-      <Header />
-      <div className="main-content">
-        <Routes>
-          <Route path="/" element={<HomePage />} />
-          <Route path="/login" element={<Login />} />
-          <></>
-          <Route path="/admin" element={
-            <ProtectedRoute role={"admin"}>
-                <AdminPage />
-            </ProtectedRoute>
-          }>        
-            <Route path="products" element={<Products />} />
-            <Route path="users" element={<Users />} />    
-          </Route>
+    <BrowserRouter>
+      <Routes>
+        {/* Ruta pública */}
+        <Route path="/" element={<Login />} />
 
-        </Routes>
-      </div>
-      <Footer />
-    </>
+        {/* Rutas protegidas dentro del Dashboard */}
+        <Route path="/dashboard" element={<DashboardLayout />}>
+          <Route path="mesas" element={<Mesas />} />
+          <Route path="pos" element={<POSLayout />} />
+        </Route>
+      </Routes>
+    </BrowserRouter>
   );
 }
 
