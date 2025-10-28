@@ -17,14 +17,13 @@
 - 🧩 *Scrum Master:* Argüello, Silvia Patricia  
 - 👨‍🔧 *Developers:* Ybarra, Argüello, De la Cruz Cristian German, Sanagua Benjamin Edgardo.  
 
------------------------------------------------------------------------------------------------------------------------------------------
-
+------------------------------------------------------------------------------------------------------------------------------
 ## 🆔 IDENTIFICACIÓN DEL PROYECTO  
 
 - **Nombre del Proyecto:** Sistema de Gestión Integral — *La Vieja Estación (RestoBar)*  
 - **Patrocinador / Sponsor:** La Vieja Estación – RestoBar (Propietaria / Gerente: *Jaqueline Valdivieso*)  
 
------------------------------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------------------
 
 ## 🎯 1. JUSTIFICACIÓN / PROPÓSITO  
 
@@ -48,8 +47,7 @@ Desarrollar y entregar un prototipo funcional y documentado (aplicación web + b
 - ✅ Información cuantitativa para decisiones (qué vender, cuánto comprar).  
 - ✅ Material técnico y funcional para la presentación final del TFI.  
 
------------------------------------------------------------------------------------------------------------------------------------------
-
+------------------------------------------------------------------------------------------------------------------------------
 ## 🧩 2. OBJETIVO GENERAL  
 
 Diseñar, desarrollar e implementar un **sistema de gestión integral (prototipo funcional)** para *La Vieja Estación – RestoBar*, que permita:  
@@ -60,8 +58,7 @@ Diseñar, desarrollar e implementar un **sistema de gestión integral (prototipo
 - Generar reportes e informes.  
 - Entregar la documentación completa requerida para la evaluación final del TFI.  
 
------------------------------------------------------------------------------------------------------------------------------------------
-
+------------------------------------------------------------------------------------------------------------------------------
 ## 🎯 3. OBJETIVOS ESPECÍFICOS  
 
 1. 🧾 Implementar módulo **POS** con creación de comandas, división de cuentas, descuentos y generación de tickets PDF.  
@@ -73,7 +70,7 @@ Diseñar, desarrollar e implementar un **sistema de gestión integral (prototipo
 7. 📚 Entregar **documentación técnica y de usuario** (README, manual, presentación, informe PDF).  
 8. 🐳 Preparar entorno local con **Docker / docker-compose** y scripts MongoDB de inicialización y seed.  
 
------------------------------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------------------
 
 ## 📦 4. ALCANCE Y LIMITACIONES  
 
@@ -96,7 +93,7 @@ Diseñar, desarrollar e implementar un **sistema de gestión integral (prototipo
 - 🚫 Sin aplicación móvil nativa (solo web adaptable).  
 - 🚫 Reportes avanzados limitados a consultas básicas.  
 
------------------------------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------------------
 
 ## 🧾 5. ENTREGABLES  
 
@@ -110,7 +107,7 @@ Diseñar, desarrollar e implementar un **sistema de gestión integral (prototipo
 - 🧑‍🏫 Presentación final (PowerPoint o PDF) y defensa del TFI.  
 - 🐳 Herramienta Docker para despliegue completo del sistema.  
 
------------------------------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------------------
 
 ## 🏆 6. CRITERIOS DE ÉXITO  
 
@@ -123,8 +120,7 @@ Diseñar, desarrollar e implementar un **sistema de gestión integral (prototipo
 - ✅ Consultas rápidas (<2 segundos por operación básica).  
 - ✅ Instalación con Docker completada sin errores.  
 
------------------------------------------------------------------------------------------------------------------------------------------
-
+------------------------------------------------------------------------------------------------------------------------------
 ## 📅 7. CRONOGRAMA INICIAL (Sprints)  
 
 Duración propuesta: **6 sprints + Sprint 0 (preparación)** — cada uno de 1 semana.  
@@ -139,7 +135,7 @@ Duración propuesta: **6 sprints + Sprint 0 (preparación)** — cada uno de 1 s
 | 🧪 Sprint 5 | Semanas 13–14 | Pruebas, validaciones y documentación. |
 | 🎓 Sprint 6 | Semanas 15–16 | Presentación y defensa final. |
 
------------------------------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------------------
 
 ### ✍️ *Documento generado para la Tecnicatura Universitaria en Programación (UTN – FRT, 2025)*  
 **TFI – “La Vieja Estación RestoBar”**
